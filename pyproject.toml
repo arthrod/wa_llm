@@ -22,7 +22,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "notebook>=7.3.2",
+    "notebook>=7.5.6",
     "pandas>=2.2.3",
     "nbstripout>=0.8.1",
     "whatstk>=0.7.1",
